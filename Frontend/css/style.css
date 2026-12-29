@@ -555,6 +555,65 @@ a:hover {
     position: relative;
     height: 250px;
 }
+
+/* Receipt Modal Overlay */
+.receipt-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 42, 94, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 2100;
+}
+
+.receipt-backdrop.d-none {
+    display: none !important;
+}
+
+.receipt-card {
+    width: 100%;
+    max-width: 440px;
+    background: white;
+    color: var(--grey-800);
+    border-radius: var(--radius);
+    padding: 26px;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.25);
+}
+
+.receipt-header {
+    text-align: center;
+    border-bottom: 1.5px dashed var(--grey-300);
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+}
+
+.receipt-amount {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 6px 0 4px;
+}
+
+.receipt-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--grey-100);
+    font-size: 14px;
+}
+
+.receipt-row .label {
+    color: var(--grey-500);
+}
+
+.receipt-row .value {
+    font-weight: 600;
+    text-align: right;
+    word-break: break-word;
+}
+
 /* Dark Theme */
 [data-theme="dark"] {
     --grey-50: #0f172a;
@@ -626,3 +685,31 @@ a:hover {
     color: #94a3b8 !important;
 }
 
+/* Print Only the Receipt Modal */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #receiptModal,
+    #receiptModal * {
+        visibility: visible;
+    }
+
+    #receiptModal {
+        position: fixed;
+        inset: 0;
+        background: white !important;
+        align-items: flex-start;
+        padding-top: 40px;
+    }
+
+    .receipt-card {
+        box-shadow: none !important;
+        border: 1px solid #d5dbe5;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+}
