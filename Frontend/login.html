@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | SimBank</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="auth-wrapper">
+
+        <!-- Left Side Branding -->
+
+        <section class="auth-brand">
+
+            <h1>
+                <i class="fa-solid fa-building-columns me-2"></i>
+                SimBank
+            </h1>
+
+            <p class="lead opacity-75">
+                Online Banking Simulation System
+            </p>
+
+            <div class="feature">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <span>
+                    Secure and simple banking simulation
+                </span>
+
+            </div>
+
+            <div class="feature">
+
+                <i class="fa-solid fa-right-left"></i>
+
+                <span>
+                    Easy money transfer and transactions
+                </span>
+
+            </div>
+
+            <div class="feature">
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                <span>
+                    Track your transaction history
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Right Side Login Form -->
+
+        <section class="auth-form-side">
+
+            <div class="auth-card">
+
+                <div class="brand-logo mb-3">
+
+                    <i class="fa-solid fa-building-columns me-2"></i>
+
+                    SimBank
+
+                </div>
+
+                <h4 class="fw-bold mb-1">
+                    Welcome Back!
+                </h4>
+
+                <p class="text-secondary mb-4">
+                    Log in to access your bank account.
+                </p>
+
+
+                <!-- Login Form -->
+
+                <form id="loginForm" novalidate>
+
+                    <!-- Email -->
+
+                    <div class="mb-3">
+
+                        <label class="form-label" for="email">
+                            Email Address
+                        </label>
+
+                        <div class="input-icon">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="email"
+                                class="form-control"
+                                placeholder="Enter your email"
+                                autocomplete="username"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Password -->
+
+                    <div class="mb-4">
+
+                        <label class="form-label" for="password">
+                            Password
+                        </label>
+
+                        <div class="input-icon">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input
+                                type="password"
+                                id="password"
+                                class="form-control"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Login Button -->
+
+                    <button
+                        type="submit"
+                        id="loginBtn"
+                        class="btn btn-bank w-100">
+
+                        <i class="fa-solid fa-right-to-bracket me-2"></i>
+
+                        Log In
+
+                    </button>
+
+                </form>
+
+
+                <!-- Registration Link -->
+
+                <p class="text-center mt-4 mb-0">
+
+                    New customer?
+
+                    <a href="register.html">
+                        Open an Account
+                    </a>
+
+                </p>
+
+
+                <!-- Simulation Information -->
+
+                <div class="sim-note">
+
+                    <i class="fa-solid fa-circle-info me-1"></i>
+
+                    Educational simulation only.
+                    No real money or banking services are involved.
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- JavaScript Files -->
+
+    <script src="js/api.js"></script>
+
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>
