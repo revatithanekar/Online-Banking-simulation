@@ -550,6 +550,11 @@ a:hover {
     background: rgba(255, 255, 255, 0.28);
 }
 
+/* Charts */
+.chart-wrap {
+    position: relative;
+    height: 250px;
+}
 /* Dark Theme */
 [data-theme="dark"] {
     --grey-50: #0f172a;
