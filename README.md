@@ -1,10 +1,8 @@
-from pathlib import Path
 
-readme = r"""# SimBank – Online Banking Simulation
+Online Banking Simulation
 
 SimBank is an online banking simulation project with a web-based frontend and a Java Spring Boot backend. It demonstrates common banking operations such as account registration, login, viewing account details, deposits, withdrawals, fund transfers, and transaction history.
 
-> **Important:** This is an educational/demo project. It is not intended for real banking or production use.
 
 ## Features
 
@@ -170,9 +168,5 @@ Authentication is handled using JWT. Protected endpoints require the authenticat
 - Never publish database passwords, JWT secrets, or other private configuration values.
 - The `backend/target/` directory contains generated build output and normally does not need to be committed.
 - If you encounter a database connection error, check that MySQL is running and that the database name, username, and password are correct.
+> **Important:** This is an educational/demo project. It is not intended for real banking or production use.
 
-
-
-path = Path("/mnt/data/README.md")
-path.write_text(readme, encoding="utf-8")
-print(f"Created {path}")
